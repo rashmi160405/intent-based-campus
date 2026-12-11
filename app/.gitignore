@@ -1,0 +1,26 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Monitoring data
+prometheus_data/
+
+# Generated runtime files
+intent_history.json
+latest_intent.txt
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Windows and editor files
+Thumbs.db
+.DS_Store
+.vscode/
